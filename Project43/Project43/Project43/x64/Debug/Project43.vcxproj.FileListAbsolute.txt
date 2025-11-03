@@ -1,0 +1,15 @@
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.vcxproj.AssemblyReference.cache
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.vcxproj.ResolveComReference.cache
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm1.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm10.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm2.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm3.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm4.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm5.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm6.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm7.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm8.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm9.resources
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.vcxproj.GenerateResource.cache
+C:\Users\LENOVO\source\repos\Project43\Project43\x64\Debug\Project43.MyForm11.resources

@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>Как вам уже известно, учёные нашего парка заменяли недостающие участки генетического кода фрагментами ДНК современных животных. В результате таких замещений динозавры могли приобретать внешние изменения. Наши велоцерапторы стали значительно крупнее и массивнее (возможно, даже обрели... разум?), а также утратили оперение. На «живом» фото представлены велоцерапторы из нашего парка, а на обычной фотографии — научно обоснованная реконструкция внешнего вида этого древнего хищника. Введение Как и другие обитатели парка, велоцерапторы подверглись генетическим модификациям: стали крупнее, массивнее и утратили оперение. Однако научные реконструкции показывают иное — это были сравнительно небольшие, перьевые хищники. Таксономия и время существования Велоцераптор относится к семейству Dromaeosauridae в отряде теропод. Наиболее изучены два вида — Velociraptor mongoliensis и V. osmolskae, жившие 75–71 млн лет назад в позднем меловом периоде. Ископаемые находки из пустынь Монголии и Китая обеспечили отличную сохранность костей. История изучения Первое описание рода было опубликовано в 1924 году палеонтологом Г.Ф. Осборном. В дальнейшем морфологические и таксономические исследования показали ключевое место велоцераптора в эволюции дромэозавридов и его возможную связь с птицами. Морфология и анатомия Велоцераптор был небольшим, но ловким хищником. – Длина тела: 1,5–1,8 м – Высота в области таза: 40–70 см – Масса: 15–20 кг (до 24 кг). Его костяк был полым и лёгким, что обеспечивало быструю реакцию и высокую манёвренность. Особенность — изогнутый коготь на втором пальце стопы длиной 6–7 см, вероятно, использовавшийся при атаке. Оперение предположительно присутствовало, что подтверждается находками у родственных видов, и подчёркивает его близость к птицам. Палеобиология и поведение Строение конечностей и длинного жёсткого хвоста обеспечивало отличную маневренность и равновесие. Велоцераптор, вероятно, был активным охотником, способным к резким рывкам и смене направления. Некоторые исследователи предполагают элементы социального поведения, но данные об организованной охоте остаются спорными. Эволюционная значимость Анатомия велоцераптора (в частности, кисти и перьевой покров) демонстрирует адаптации, схожие с протоптичьими признаками. Это делает его важным звеном в цепи, ведущей от некрупных теропод к современным птицам. Заключение Велоцераптор остаётся ключевым объектом палеонтологических исследований. Его морфология и предполагаемое поведение проливают свет на адаптации хищных динозавров позднего мела. Применение новых методов — от 3D-моделирования до анализа костной микроструктуры — позволяет уточнять его облик и эволюционные связи с другими тероподами.</value>
+  </data>
+</root>
