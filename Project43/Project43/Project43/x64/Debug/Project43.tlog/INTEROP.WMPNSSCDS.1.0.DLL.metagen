@@ -1,0 +1,93 @@
+ImageRuntimeVersion: v4.0.30319
+Assembly Interop.WMPNSSCDS.1.0, Version=1.0.*, Culture=Инвариантный язык (Инвариантная страна): 
+	hash=SHA1, flags=PublicKey
+Assembly mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089: 
+	hash=None, flags=None
+Interface WMPNSSCDS.IUPnPService_ConnectionManager: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Properties:
+    System.String SourceProtocolInfo 'get ' : 
+    System.String SinkProtocolInfo 'get ' : 
+    System.String CurrentConnectionIDs 'get ' : 
+    System.String A_ARG_TYPE_ConnectionStatus 'get ' : 
+    System.String A_ARG_TYPE_ConnectionManager 'get ' : 
+    System.String A_ARG_TYPE_Direction 'get ' : 
+    System.String A_ARG_TYPE_ProtocolInfo 'get ' : 
+    Int32 A_ARG_TYPE_ConnectionID 'get ' : 
+    Int32 A_ARG_TYPE_AVTransportID 'get ' : 
+    Int32 A_ARG_TYPE_RcsID 'get ' : 
+  Methods:
+    get_SourceProtocolInfo(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_SinkProtocolInfo(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_CurrentConnectionIDs(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_ConnectionStatus(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_ConnectionManager(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_Direction(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_ProtocolInfo(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_ConnectionID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_AVTransportID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_RcsID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    GetProtocolInfo(Object(In, HasFieldMarshal), String&(In, Out, HasFieldMarshal), String&(In, Out, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetCurrentConnectionIDs(Object(In, HasFieldMarshal), String&(In, Out, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetCurrentConnectionInfo(Object(In, HasFieldMarshal), Int32(In), Int32&(In, Out), Int32&(In, Out), String&(In, Out, HasFieldMarshal), String&(In, Out, HasFieldMarshal), Int32&(In, Out), String&(In, Out, HasFieldMarshal), String&(In, Out, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Interface WMPNSSCDS.IUPnPService_ContentDirectory: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Properties:
+    System.String A_ARG_TYPE_ObjectID 'get ' : 
+    System.String A_ARG_TYPE_Result 'get ' : 
+    System.String A_ARG_TYPE_SearchCriteria 'get ' : 
+    System.String A_ARG_TYPE_BrowseFlag 'get ' : 
+    System.String A_ARG_TYPE_Filter 'get ' : 
+    System.String A_ARG_TYPE_SortCriteria 'get ' : 
+    UInt32 A_ARG_TYPE_Index 'get ' : 
+    UInt32 A_ARG_TYPE_Count 'get ' : 
+    UInt32 A_ARG_TYPE_UpdateID 'get ' : 
+    System.String A_ARG_TYPE_TagValueList 'get ' : 
+    System.String SearchCapabilities 'get ' : 
+    System.String SortCapabilities 'get ' : 
+    UInt32 SystemUpdateID 'get ' : 
+    System.String ContainerUpdateIDs 'get ' : 
+    Boolean X_RemoteSharingEnabled 'get ' : 
+  Methods:
+    get_A_ARG_TYPE_ObjectID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_Result(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_SearchCriteria(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_BrowseFlag(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_Filter(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_SortCriteria(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_Index(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_Count(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_UpdateID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_TagValueList(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_SearchCapabilities(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_SortCapabilities(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_SystemUpdateID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_ContainerUpdateIDs(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_X_RemoteSharingEnabled(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    GetSearchCapabilities(Object(In, HasFieldMarshal), String&(In, Out, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetSortCapabilities(Object(In, HasFieldMarshal), String&(In, Out, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    GetSystemUpdateID(Object(In, HasFieldMarshal), UInt32&(In, Out)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    Browse(Object(In, HasFieldMarshal), String(In, HasFieldMarshal), String(In, HasFieldMarshal), String(In, HasFieldMarshal), UInt32(In), UInt32(In), String(In, HasFieldMarshal), String&(In, Out, HasFieldMarshal), UInt32&(In, Out), UInt32&(In, Out), UInt32&(In, Out)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    Search(Object(In, HasFieldMarshal), String(In, HasFieldMarshal), String(In, HasFieldMarshal), String(In, HasFieldMarshal), UInt32(In), UInt32(In), String(In, HasFieldMarshal), String&(In, Out, HasFieldMarshal), UInt32&(In, Out), UInt32&(In, Out), UInt32&(In, Out)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    UpdateObject(Object(In, HasFieldMarshal), String(In, HasFieldMarshal), String(In, HasFieldMarshal), String(In, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    X_GetRemoteSharingStatus(Object(In, HasFieldMarshal), Boolean&(In, Out)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+Interface WMPNSSCDS.IUPnPService_MediaReceiverRegistrar: AutoLayout, AnsiClass, Class, Public, ClassSemanticsMask, Abstract, Import
+  Properties:
+    System.String A_ARG_TYPE_DeviceID 'get ' : 
+    Int32 A_ARG_TYPE_Result 'get ' : 
+    System.Array A_ARG_TYPE_RegistrationReqMsg 'get ' : 
+    System.Array A_ARG_TYPE_RegistrationRespMsg 'get ' : 
+    UInt32 AuthorizationGrantedUpdateID 'get ' : 
+    UInt32 AuthorizationDeniedUpdateID 'get ' : 
+    UInt32 ValidationSucceededUpdateID 'get ' : 
+    UInt32 ValidationRevokedUpdateID 'get ' : 
+  Methods:
+    get_A_ARG_TYPE_DeviceID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_Result(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_RegistrationReqMsg(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_A_ARG_TYPE_RegistrationRespMsg(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_AuthorizationGrantedUpdateID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_AuthorizationDeniedUpdateID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_ValidationSucceededUpdateID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    get_ValidationRevokedUpdateID(): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract, SpecialName
+    IsAuthorized(Object(In, HasFieldMarshal), String(In, HasFieldMarshal), Int32&(In, Out)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    RegisterDevice(Object(In, HasFieldMarshal), Array(In, HasFieldMarshal), Object&(In, Out, HasFieldMarshal)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
+    IsValidated(Object(In, HasFieldMarshal), String(In, HasFieldMarshal), Int32&(In, Out)): PrivateScope, Public, Virtual, HideBySig, VtableLayoutMask, Abstract
